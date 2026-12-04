@@ -1,6 +1,6 @@
 # Hi there, I'm Arhiana A. Diego! 👋
 
-## About Me
+## About Me 
 I am Arhiana A. Diego, with a flair for coding and database management skills. I thrive on tackling complex problems and crafting elegant solutions. My journey in tech has started when I took the BS Information Technology program.
 
 ## Education
